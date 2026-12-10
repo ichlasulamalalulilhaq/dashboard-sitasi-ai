@@ -1,0 +1,22 @@
+uji,ukuran,nilai,bacaan
+Proyeksi fraksional,NMI komunitas vs utama,0.2495,sensitif
+Proyeksi fraksional,Modularity (utama → fraksional),0.186 → 0.115,lihat nilai
+Proyeksi fraksional,Jumlah komunitas (utama → fraksional),3 → 4,lihat nilai
+Self-citation dimasukkan,Irisan top-10 paper,10/10,stabil
+Self-citation dimasukkan,Irisan top-20 paper,20/20,stabil
+Self-citation dimasukkan,Irisan top-100 paper,98/100,stabil
+Self-citation dimasukkan,Kendall τ skor (gabungan top-100),0.9561,stabil/mirip
+Tanpa filter tipe,Irisan top-10 paper,10/10,stabil
+Tanpa filter tipe,Irisan top-20 paper,18/20,stabil
+Tanpa filter tipe,Irisan top-100 paper,96/100,stabil
+Tanpa filter tipe,Kendall τ skor (gabungan top-100),0.9294,stabil/mirip
+Tanpa filter tipe,Kendall τ urutan porsi bidang,1.0,stabil/mirip
+Tanpa filter tipe,Perubahan porsi bidang terbesar (poin persen),0.3005,lihat nilai
+Tanpa jurnal non-AI,Irisan top-10 paper,10/10,stabil
+Tanpa jurnal non-AI,Irisan top-20 paper,20/20,stabil
+Tanpa jurnal non-AI,Irisan top-100 paper,100/100,stabil
+Tanpa jurnal non-AI,Kendall τ skor (gabungan top-100),0.9842,stabil/mirip
+Tanpa jurnal non-AI,Kendall τ urutan porsi bidang,0.9754,stabil/mirip
+Tanpa jurnal non-AI,"Porsi non-teknis (utama → tanpa jurnal non-AI), %",26.52 → 25.14,lihat nilai
+Tanpa jurnal non-AI,NMI komunitas vs utama,0.9118,stabil/mirip
+Tanpa jurnal non-AI,Modularity,0.1903,lihat nilai

@@ -1,0 +1,27 @@
+bidang,sitasi,persen,peringkat,kelompok
+Computer Science,2633145,47.186619163665476,1,teknis
+Engineering,1467261,26.293685315734212,2,teknis
+Decision Sciences,276591,4.956580127982848,3,non-teknis
+Medicine,170551,3.0563167182142683,4,non-teknis
+Social Sciences,164885,2.954780576383367,5,non-teknis
+Psychology,133997,2.401259865322146,6,non-teknis
+"Business, Management and Accounting",131459,2.3557782684342485,7,non-teknis
+Neuroscience,101993,1.8277401542109275,8,non-teknis
+Environmental Science,78544,1.4075281898987488,9,non-teknis
+Agricultural and Biological Sciences,71182,1.2755993024721524,10,non-teknis
+Physics and Astronomy,67371,1.2073052261365427,11,non-teknis
+Health Professions,52924,0.9484113607939675,12,non-teknis
+"Biochemistry, Genetics and Molecular Biology",46067,0.8255322000925044,13,non-teknis
+Mathematics,44060,0.7895662564542024,14,non-teknis
+Arts and Humanities,36889,0.6610601369573098,15,non-teknis
+"Economics, Econometrics and Finance",29172,0.5227695604467089,16,non-teknis
+Earth and Planetary Sciences,22255,0.39881518468879423,17,non-teknis
+Materials Science,20464,0.3667200152537176,18,non-teknis
+Energy,12648,0.22665533389997167,19,non-teknis
+Chemistry,9665,0.17319922534339233,20,non-teknis
+Dentistry,4141,0.07420775914609287,21,non-teknis
+Chemical Engineering,1440,0.025805161354835484,22,non-teknis
+Immunology and Microbiology,1315,0.023565129987228237,23,non-teknis
+"Pharmacology, Toxicology and Pharmaceutics",1134,0.020321564566932945,24,non-teknis
+Nursing,659,0.011809445370025406,25,non-teknis
+Veterinary,467,0.008368757189380674,26,non-teknis

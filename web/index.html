@@ -1,0 +1,481 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<link rel="stylesheet" href="gaya.css">
+<div class="sa">
+
+<header class="sa-hero" id="atas">
+  <div class="sa-wrap">
+    <p class="sa-eyebrow">Proyek Akhir · Program Studi Sains Data · Universitas Sebelas Maret</p>
+    <h1>Paper Artificial Intelligence Paling Berpengaruh Lintas Bidang Akademik: <span>Analisis Jaringan Sitasi Bipartit dan Temporal pada 100 Jurnal AI Berindeks Scopus (2016–2026)</span></h1>
+    <p class="sa-authors">Ikhsan Tri Yogatama · Irfan Adi Nugroho · Ichlasul Amal Al Ulil Haq · Bambang Widoyono</p>
+    <p class="sa-affil">Program Studi Sains Data, Fakultas Teknologi Informasi dan Sains Data, Universitas Sebelas Maret</p>
+    <p class="sa-lede">Paper AI mana yang benar-benar dipakai <b>di luar</b> dunia AI, oleh siapa, dan apa yang berubah setelah ChatGPT? Jawabannya dari <b data-draw="v" data-source="kpi" data-field="angka" data-where="ukuran=relasi_bersih" data-fmt="n0">—</b> sitasi bersih ke <b data-draw="v" data-source="kpi" data-field="angka" data-where="ukuran=artikel" data-fmt="n0">—</b> paper di <b data-draw="v" data-source="kpi" data-field="angka" data-where="ukuran=jurnal" data-fmt="n0">—</b> jurnal AI.</p>
+    <div class="sa-high" id="temuan-utama">
+      <div style="--c:#F2B134"><span class="k">Paper nomor 1 lintas bidang</span><span class="n" style="font-size:18px;line-height:1.3" data-draw="v" data-source="t04" data-field="judul" data-row="0" data-fmt="txt">—</span><span class="d">bukan yang paling banyak dikutip</span></div>
+      <div style="--c:#E8684A"><span class="k">Sitasi dari bidang non-teknis</span><span class="n" data-draw="v" data-source="porsi_nonteknis" data-fmt="pct1">—</span><span class="d">sisanya dari Computer Science dan Engineering</span></div>
+      <div style="--c:#A6D96A"><span class="k">Subbidang pindah kelompok</span><span class="n" data-draw="v" data-source="t14" data-field="jumlah_subbidang" data-where="status=pindah" data-fmt="n0">—</span><span class="d">setelah ChatGPT, termasuk Artificial Intelligence</span></div>
+      <div style="--c:#79B4F0"><span class="k">Ketepatan tebakan dini</span><span class="n" data-draw="v" data-source="t19" data-field="PR_AUC" data-row="3" data-fmt="n3">—</span><span class="d">PR-AUC; tebakan acak hanya <span data-draw="v" data-source="t19" data-field="PR_AUC" data-where="model=Tebakan acak" data-fmt="n3">—</span></span></div>
+    </div>
+    <div class="sa-rqstrip" aria-label="Lima pertanyaan penelitian">
+      <button type="button" data-ke="rq1"><b>RQ1</b>Paper AI mana yang paling berpengaruh lintas bidang?</button>
+      <button type="button" data-ke="rq2"><b>RQ2</b>Bidang mana yang paling banyak memakai paper AI?</button>
+      <button type="button" data-ke="rq3"><b>RQ3</b>Kelompok bidang apa yang terbentuk, dan berubahkah?</button>
+      <button type="button" data-ke="rq4"><b>RQ4</b>Siapa penulis AI paling berpengaruh lintas bidang?</button>
+      <button type="button" data-ke="rq5"><b>RQ5</b>Bisakah paper bintang ditebak sejak dini?</button>
+    </div>
+    <div class="sa-formula" id="cara-membaca-skor">
+      <span class="eq">Skor = log(1 + <i>sitasi ternormalisasi</i>) × <em>Rao–Stirling</em></span>
+      <p><b>Cara membaca skor.</b> Paper unggul jika <span style="color:#F2B134">banyak dikutip</span> <b>dan</b> pengutipnya <span style="color:#79B4F0">beragam serta berjauhan bidangnya</span>. Paper yang populer di satu bidang saja tidak otomatis unggul.</p>
+    </div>
+  </div>
+</header>
+
+<nav class="sa-nav" aria-label="Bagian">
+  <div class="sa-wrap">
+    <button type="button" data-ke="data"><span>01</span>Data</button>
+    <button type="button" data-ke="rq1"><span>02</span>Paper</button>
+    <button type="button" data-ke="rq2"><span>03</span>Bidang</button>
+    <button type="button" data-ke="rq3"><span>04</span>Komunitas</button>
+    <button type="button" data-ke="rq4"><span>05</span>Penulis</button>
+    <button type="button" data-ke="rq5"><span>06</span>Prediksi</button>
+    <button type="button" data-ke="ketahanan"><span>07</span>Ketahanan</button>
+    <button type="button" data-ke="kesimpulan"><span>08</span>Kesimpulan</button>
+  </div>
+</nav>
+
+<main class="sa-wrap">
+
+<!-- 01 DATA -->
+<section class="sa-sec" id="data">
+  <div class="sa-head"><span class="sa-num">01</span><h2>Data: besar, bersih, dan sangat timpang</h2><p>Sitasi diambil dari OpenAlex untuk paper AI terbitan 2016–2026, lalu disaring sebelum dianalisis.</p></div>
+  <div class="sa-kpis" id="kpi-data" data-embeddable>
+    <div class="sa-kpi"><span class="v dash-skeleton" data-draw="v" data-source="kpi" data-field="angka" data-where="ukuran=artikel" data-fmt="n0">—</span><span class="l">Paper AI</span></div>
+    <div class="sa-kpi"><span class="v dash-skeleton" data-draw="v" data-source="kpi" data-field="angka" data-where="ukuran=penulis" data-fmt="n0">—</span><span class="l">Penulis AI</span></div>
+    <div class="sa-kpi"><span class="v dash-skeleton" data-draw="v" data-source="kpi" data-field="angka" data-where="ukuran=pengutip" data-fmt="n0">—</span><span class="l">Karya pengutip</span></div>
+    <div class="sa-kpi"><span class="v dash-skeleton" data-draw="v" data-source="kpi" data-field="angka" data-where="ukuran=subbidang" data-fmt="n0">—</span><span class="l">Subbidang pengutip dari <span data-draw="v" data-source="kpi" data-field="angka" data-where="ukuran=bidang" data-fmt="n0">—</span> bidang</span></div>
+  </div>
+  <div class="sa-grid sa-mt">
+    <article class="sa-card" id="pembersihan" data-embeddable>
+      <h3>Dari data mentah ke data bersih</h3>
+      <p class="sa-sub">Sisa relasi sitasi setelah tiap penyaringan.</p>
+      <div class="sa-funnel" data-draw="corong" data-source="t01"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li><b><span data-draw="v" data-source="t01" data-field="persen_dari_mentah" data-where="kode=retained" data-fmt="pct1">—</span></b> data tetap dipakai, jadi penyaringan tidak membuang banyak informasi.</li>
+        <li>Pembuangan terbesar adalah <span class="hl">self-citation</span> (<span data-draw="v" data-source="t01" data-field="persen_dari_mentah" data-where="kode=self_citation" data-fmt="pct1">—</span>). Penulis yang mengutip dirinya sendiri tidak dihitung sebagai pengaruh ke bidang lain.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="tipe-pengutip" data-embeddable>
+      <h3>Siapa yang mengutip?</h3>
+      <p class="sa-sub">Jenis karya pengutip.</p>
+      <div class="sa-svgbox" style="min-height:220px" data-draw="tipe" data-source="tipe_pengutip"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Sebagian besar pengutip adalah artikel jurnal (<span data-draw="v" data-source="tipe_pengutip" data-field="persen" data-where="tipe_pengutip=article" data-fmt="pct1">—</span>), disusul paper konferensi (<span data-draw="v" data-source="tipe_pengutip" data-field="persen" data-where="tipe_pengutip=conference-paper" data-fmt="pct1">—</span>).</li>
+        <li>Preprint, editorial, dan tipe lain dibuang agar yang dihitung hanya karya ilmiah yang sudah melalui proses terbit.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="jurnal" data-embeddable>
+      <h3>100 jurnal AI: besar belum tentu paling dikutip</h3>
+      <div class="sa-legend"><span><i class="o" style="background:#F2B134"></i>Q1</span><span><i class="o" style="background:#79B4F0"></i>Q2</span><span>ukuran = total sitasi</span></div>
+      <div class="sa-svgbox" data-draw="jurnal" data-source="jurnal_ai"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li><b data-draw="v" data-source="jurnal_puncak" data-field="jurnal" data-where="ukuran=artikel" data-fmt="txt">—</b> paling produktif (<span data-draw="v" data-source="jurnal_puncak" data-field="nilai" data-where="ukuran=artikel" data-fmt="n0">—</span> artikel), tetapi tiap artikelnya rata-rata hanya dikutip <span data-draw="v" data-source="jurnal_ai" data-field="sitasi_per_artikel" data-row="0" data-fmt="n1">—</span> kali.</li>
+        <li>Sitasi per artikel tertinggi dimiliki <b data-draw="v" data-source="jurnal_puncak" data-field="jurnal" data-where="ukuran=per_artikel" data-fmt="txt">—</b> (<span data-draw="v" data-source="jurnal_puncak" data-field="nilai" data-where="ukuran=per_artikel" data-fmt="n1">—</span>), jurnal sistem informasi yang banyak dibaca bidang bisnis dan sosial.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="sebaran" data-embeddable>
+      <h3>Sitasi menumpuk di sedikit paper</h3>
+      <div class="sa-big"><span class="n" data-draw="v" data-source="tl03" data-field="nilai" data-where="statistik=porsi sitasi 1%25 paper teratas (%25)" data-fmt="pct0">—</span><span class="t">sitasi dimiliki hanya 1% paper teratas</span></div>
+      <div class="sa-vs">
+        <div><span class="t">Median sitasi</span><span class="n" data-draw="v" data-source="tl03" data-field="nilai" data-where="statistik=median sitasi" data-fmt="n0">—</span></div>
+        <div><span class="t">Rata-rata sitasi</span><span class="n" data-draw="v" data-source="tl03" data-field="nilai" data-where="statistik=rata-rata sitasi" data-fmt="n1">—</span></div>
+        <div class="hi"><span class="t">Koefisien Gini</span><span class="n" data-draw="v" data-source="tl03" data-field="nilai" data-where="statistik=Gini" data-fmt="n2">—</span></div>
+        <div><span class="t">Paper belum dikutip</span><span class="n" data-draw="v" data-source="tl03" data-field="nilai" data-where="statistik=paper tanpa sitasi bersih (%25)" data-fmt="pct0">—</span></div>
+      </div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Rata-rata jauh di atas median: segelintir paper “raksasa” menarik rata-rata ke atas, sementara paper biasa hanya dikutip beberapa kali.</li>
+        <li>Karena itu jumlah sitasi mentah menyesatkan. Penelitian ini menormalkan sitasi per tahun terbit dan menambahkan keragaman pengutip.</li>
+      </ul></div>
+    </article>
+  </div>
+</section>
+
+<!-- 02 RQ1 -->
+<section class="sa-sec" id="rq1">
+  <div class="sa-head"><span class="sa-num">02</span><h2><span class="sa-tag">RQ1</span>Paper AI paling berpengaruh lintas bidang</h2><p>Paper terbitan 2016–2024 dengan ≥ <span data-draw="v" data-source="parameter" data-field="nilai" data-where="kunci=min_sitasi_peringkat" data-fmt="n0">—</span> sitasi bersih diperingkat dengan skor lintas bidang.</p></div>
+  <div class="sa-answer"><span class="ic">!</span><p>Juaranya <b data-draw="v" data-source="t04" data-field="judul" data-row="0" data-fmt="txt">—</b>. Paper yang paling dipakai bidang lain adalah <b>tinjauan, survei, dan opini</b>, bukan paper yang memperkenalkan algoritma baru.</p></div>
+  <div class="sa-grid">
+    <article class="sa-card wide" id="top10-paper" data-embeddable>
+      <h3>Sepuluh paper dengan skor lintas bidang tertinggi</h3>
+      <p class="sa-sub">Garis kuning kecil = interval bootstrap 95% Rao–Stirling. Batang di kolom skor = besar skor.</p>
+      <div class="sa-tw">
+        <table class="sa-t" data-source="t04" data-row-key="peringkat_utama">
+          <thead><tr><th data-field="peringkat_utama">#</th><th data-field="judul">Judul</th><th data-field="tipe">Tipe</th><th class="r" data-field="sitasi">Sitasi</th><th data-field="rao_stirling">Rao–Stirling</th><th class="r" data-field="n_subbidang">Subbidang</th><th class="r" data-field="skor">Skor</th></tr></thead>
+          <tbody data-draw="t04"></tbody>
+        </table>
+      </div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Tujuh dari sepuluh adalah survei, tinjauan, atau opini. Bidang lain belajar AI lewat paper yang <b>merangkum dan menjelaskan</b>.</li>
+        <li>Paper nomor 1 dikutip <span data-draw="v" data-source="t04" data-field="n_subbidang" data-row="0" data-fmt="n0">—</span> subbidang dengan Rao–Stirling <span data-draw="v" data-source="t04" data-field="rao_stirling" data-row="0" data-fmt="n3">—</span>: metode graf AI ini dipakai jauh di luar ilmu komputer.</li>
+        <li>Interval bootstrap sempit (<span data-draw="v" data-source="ci_lebar" data-field="nilai" data-where="ukuran=min" data-fmt="n3">—</span>–<span data-draw="v" data-source="ci_lebar" data-field="nilai" data-where="ukuran=max" data-fmt="n3">—</span>), jadi urutannya bukan kebetulan.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="sebar-paper" data-embeddable>
+      <h3>Populer ≠ lintas bidang</h3>
+      <div class="sa-legend"><span><i class="o" style="background:#F2B134"></i>10 skor tertinggi</span><span><i class="o" style="background:#79B4F0"></i>10 sitasi terbanyak</span></div>
+      <div class="sa-svgbox" data-draw="sebar" data-source="t04 t06 parameter"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Titik kuning berada di atas: keragaman pengutipnya tinggi. Titik biru ada di kanan bawah: dikutip sangat banyak, tetapi oleh bidang yang itu-itu saja.</li>
+        <li>Faster R-CNN dikutip <span data-draw="v" data-source="rasio_cs_faster" data-fmt="n1">—</span> kali lebih banyak daripada juara RQ1, namun hanya di peringkat <b data-draw="v" data-source="t06" data-field="peringkat_utama" data-row="0" data-fmt="n0">—</b>.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="kuadran" data-embeddable>
+      <h3>Empat tipe paper</h3>
+      <p class="sa-sub"><span data-draw="v" data-source="kuadran_total" data-fmt="n0">—</span> paper; ambang sitasi <span data-draw="v" data-source="parameter" data-field="nilai" data-where="kunci=ambang_sitasi_p90" data-fmt="n0">—</span>, ambang keragaman <span data-draw="v" data-source="parameter" data-field="nilai" data-where="kunci=median_rs" data-fmt="n3">—</span>.</p>
+      <div class="sa-quad">
+        <span class="ay">Sitasi ↑</span>
+        <div class="sa-q"><span class="t">Raksasa satu bidang</span><span class="n" data-draw="v" data-source="t05" data-field="jumlah_paper" data-where="kuadran=Raksasa satu bidang" data-fmt="n0">—</span><span class="d"><span data-draw="v" data-source="kuadran_persen" data-field="persen" data-where="kuadran=Raksasa satu bidang" data-fmt="pct1">—</span> paper</span></div>
+        <div class="sa-q star"><span class="t">Bintang lintas bidang</span><span class="n" data-draw="v" data-source="t05" data-field="jumlah_paper" data-where="kuadran=Bintang lintas bidang" data-fmt="n0">—</span><span class="d"><span data-draw="v" data-source="kuadran_persen" data-field="persen" data-where="kuadran=Bintang lintas bidang" data-fmt="pct1">—</span> paper · median <span data-draw="v" data-source="t05" data-field="median_n_subbidang" data-where="kuadran=Bintang lintas bidang" data-fmt="n0">—</span> subbidang</span></div>
+        <div class="sa-q"><span class="t">Biasa</span><span class="n" data-draw="v" data-source="t05" data-field="jumlah_paper" data-where="kuadran=Biasa" data-fmt="n0">—</span><span class="d"><span data-draw="v" data-source="kuadran_persen" data-field="persen" data-where="kuadran=Biasa" data-fmt="pct1">—</span> paper</span></div>
+        <div class="sa-q"><span class="t">Jembatan kecil</span><span class="n" data-draw="v" data-source="t05" data-field="jumlah_paper" data-where="kuadran=Jembatan kecil" data-fmt="n0">—</span><span class="d"><span data-draw="v" data-source="kuadran_persen" data-field="persen" data-where="kuadran=Jembatan kecil" data-fmt="pct1">—</span> paper</span></div>
+        <span class="ax">Keragaman pengutip →</span>
+      </div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Hanya sebagian kecil paper menjadi <span class="hl">bintang</span>: banyak dikutip sekaligus beragam.</li>
+        <li>Ada banyak <b>jembatan kecil</b>: sitasinya sedikit tetapi pengutipnya beragam. Paper seperti ini tidak terlihat jika hanya memakai jumlah sitasi.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card wide" id="pemimpin-tahunan" data-embeddable>
+      <h3>Siapa memimpin setiap tahun?</h3>
+      <p class="sa-sub">Paper dengan skor tertinggi menurut tahun karya pengutip. Warna sama = paper sama; latar kuning = sesudah ChatGPT.</p>
+      <div class="sa-tlgrid" data-draw="timeline" data-source="pemimpin_tahun"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li><b>LSTM: A Search Space Odyssey</b> memimpin <span data-draw="v" data-source="lstm_memimpin" data-fmt="n0">—</span> tahun. Paper pembanding metode yang rapi dipakai lama oleh banyak bidang.</li>
+        <li>Mulai 2023 pemimpinnya berganti ke paper <span class="hl">opini ChatGPT, perspektif AI, dan etika AI</span>. Setelah ChatGPT, bidang lain lebih mencari pemahaman dampak AI daripada arsitektur model.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="kenaikan" data-embeddable>
+      <h3>Paling melonjak setelah ChatGPT</h3>
+      <p class="sa-sub">Rerata skor tahunan sebelum (2016–2022) dan sesudah (2023–2026).</p>
+      <div class="sa-svgbox" data-draw="naik" data-source="kenaikan_paper"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Lonjakan terbesar: <b data-draw="v" data-source="kenaikan_paper" data-field="nama" data-row="0" data-fmt="txt">—</b>, naik <span data-draw="v" data-source="kenaikan_paper" data-field="perubahan" data-row="0" data-fmt="n2">—</span> poin skor.</li>
+        <li>Paper etika, perspektif multidisiplin, dan GPT-3 ikut naik: perhatian bidang lain bergeser ke <b>risiko dan tata kelola AI</b>.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="paper-pra-pasca" data-embeddable>
+      <h3>Lima besar sebelum vs sesudah</h3>
+      <p class="sa-sub"><span class="sa-dot" style="display:inline-block;width:7px;height:7px;border-radius:50%;background:#6CCFB4"></span> = juga lima besar di periode lain.</p>
+      <div class="sa-two" data-draw="paperPraPasca" data-source="paper_prapasca"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Pendatang baru terkuat (terbit 2025–2026): <b data-draw="v" data-source="pendatang" data-field="judul" data-row="0" data-fmt="txt">—</b>, sudah dikutip <span data-draw="v" data-source="pendatang" data-field="n_subbidang" data-row="0" data-fmt="n0">—</span> subbidang.</li>
+        <li>Survei model bahasa besar adalah kandidat “juara” berikutnya, tetapi skornya belum stabil karena umurnya masih pendek.</li>
+      </ul></div>
+    </article>
+  </div>
+</section>
+
+<!-- 03 RQ2 -->
+<section class="sa-sec" id="rq2">
+  <div class="sa-head"><span class="sa-num">03</span><h2><span class="sa-tag">RQ2</span>Bidang yang paling banyak memakai paper AI</h2><p>Porsi sitasi 26 bidang, perubahannya setelah ChatGPT, dan intensitas pemakaian per 1.000 karya.</p></div>
+  <div class="sa-answer"><span class="ic">!</span><p>Computer Science (<b data-draw="v" data-source="t09" data-field="persen" data-where="bidang=Computer Science" data-fmt="pct1">—</b>) dan Engineering (<b data-draw="v" data-source="t09" data-field="persen" data-where="bidang=Engineering" data-fmt="pct1">—</b>) masih dominan. Yang berubah setelah ChatGPT bukan urutan bidang, melainkan <b>seberapa intens</b> bidang non-teknis memakai AI.</p></div>
+  <div class="sa-grid">
+    <article class="sa-card wide" id="porsi-tahunan" data-embeddable>
+      <h3>Komposisi pengutip setiap tahun</h3>
+      <p class="sa-sub">Porsi sitasi enam bidang terbesar; sisanya digabung. 2026 belum lengkap.</p>
+      <div class="sa-svgbox" data-draw="area" data-source="tren_bidang"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Porsi Computer Science turun dari <b data-draw="v" data-source="tren_bidang" data-field="proporsi" data-where="tahun=2016&amp;bidang=Computer Science" data-fmt="pct1">—</b> (2016) menjadi <b data-draw="v" data-source="tren_bidang" data-field="proporsi" data-where="tahun=2025&amp;bidang=Computer Science" data-fmt="pct1">—</b> (2025). AI makin banyak dipakai di luar ilmu komputer.</li>
+        <li>Engineering mengisi sebagian besar ruang itu (<span data-draw="v" data-source="tren_bidang" data-field="proporsi" data-where="tahun=2025&amp;bidang=Engineering" data-fmt="pct1">—</span> pada 2025). Bidang non-teknis tumbuh perlahan tetapi konsisten.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="bidang-26" data-embeddable>
+      <h3>Peringkat 26 bidang, 2016–2026</h3>
+      <div class="sa-legend"><span><i style="background:#79B4F0"></i>Teknis</span><span><i style="background:#F2B134"></i>Non-teknis</span></div>
+      <div class="sa-bars" data-draw="bidang26" data-source="t09"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Decision Sciences (<span data-draw="v" data-source="t09" data-field="persen" data-where="bidang=Decision Sciences" data-fmt="pct1">—</span>) adalah pengguna non-teknis terbesar: riset operasi dan manajemen sudah lama memakai optimasi dan machine learning.</li>
+        <li>Urutan bidang hampir tidak berubah antartahun (Kendall τ-b bidang tinggi, lihat bagian Ketahanan).</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="pra-pasca" data-embeddable>
+      <h3>Naik atau turun setelah ChatGPT?</h3>
+      <p class="sa-sub">Rerata porsi 2023–2026 dikurangi 2016–2022 (poin persen), bidang dengan porsi ≥ 1%.</p>
+      <div class="sa-legend"><span><i style="background:#F2B134"></i>Naik</span><span><i style="background:#79B4F0"></i>Turun</span></div>
+      <div class="sa-bars" data-draw="prapasca" data-source="t10"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Engineering naik <b data-draw="v" data-source="t10" data-field="selisih_pasca_pra_pp" data-where="bidang=Engineering" data-fmt="pp">—</b> poin, Computer Science turun <b data-draw="v" data-source="t10" data-field="selisih_pasca_pra_pp" data-where="bidang=Computer Science" data-fmt="pp">—</b> poin.</li>
+        <li>Tetapi perubahan ini sudah terjadi sebelum ChatGPT. Grafik di bawah menguji apakah ChatGPT benar-benar mengubah arah.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="uji-tren" data-embeddable>
+      <h3>Uji: apakah 2025 keluar dari tren lama?</h3>
+      <div class="sa-legend"><span><i style="background:rgba(121,180,240,.4)"></i>Pita prediksi 95% tren 2016–2022</span><span><i class="tk" style="background:#79B4F0"></i>Perkiraan tren</span><span><i class="o" style="background:#6CCFB4"></i>Nyata 2025</span></div>
+      <div class="sa-pitas" data-draw="pita" data-source="t10"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Hanya <b data-draw="v" data-source="pita_ringkas" data-field="n" data-where="ukuran=keluar" data-fmt="n0">—</b> dari <span data-draw="v" data-source="pita_ringkas" data-field="n" data-where="ukuran=total" data-fmt="n0">—</span> bidang yang porsi 2025-nya keluar dari pita. Sisanya, termasuk Engineering, <b>sesuai tren lama</b>.</li>
+        <li>Jadi ChatGPT tidak membalik peta bidang pengutip. Perubahannya melanjutkan arus yang sudah berjalan.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="tren-bidang" data-embeddable>
+      <h3>Lihat satu bidang</h3>
+      <div class="sa-ctl"><label for="sa-pilih-bidang">Bidang</label><select id="sa-pilih-bidang" class="dash-select" data-draw="pilih_bidang" data-source="tren_bidang" aria-label="Pilih bidang"></select></div>
+      <div class="sa-svgbox" data-draw="tren" data-source="tren_bidang"></div>
+      <div class="sa-why"><span class="k">Cara membaca</span><ul>
+        <li>Area kuning = sesudah ChatGPT. Titik kosong 2026 = data belum lengkap. Arahkan kursor untuk melihat porsi, sitasi, dan peringkat tiap tahun.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card wide" id="peta-intensitas" data-embeddable>
+      <h3>Intensitas pemakaian AI per bidang, 2016–2026</h3>
+      <p class="sa-sub">Engagement rate = karya bidang yang mengutip paper AI per 1.000 karya bidang. Makin terang = makin intens (skala log). Diurutkan menurut 2025.</p>
+      <div class="sa-scale">rendah<i></i>tinggi</div>
+      <div class="sa-svgbox" data-draw="heat" data-source="er_tahunan"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Semua baris makin terang ke kanan: <b>setiap bidang</b> makin banyak memakai paper AI dari tahun ke tahun, bukan hanya bidang teknis.</li>
+        <li>Pada 2025 Decision Sciences <span class="hl"><span data-draw="v" data-source="er_kali" data-fmt="n0">—</span> kali</span> lebih intens daripada Medicine. Bidang besar seperti Medicine banyak mengutip karena ukurannya, bukan karena intens.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card wide" id="engagement" data-embeddable>
+      <h3>Lonjakan intensitas sesudah ChatGPT</h3>
+      <p class="sa-sub">Batang = rerata engagement rate 2023–2026; garis tegak = rerata 2016–2022. Empat belas bidang teratas.</p>
+      <div class="sa-legend"><span><i style="background:#79B4F0"></i>Teknis</span><span><i style="background:#F2B134"></i>Non-teknis</span><span><i class="tk" style="background:#E7E1D3"></i>Rerata sebelum</span></div>
+      <div class="sa-bars" data-draw="er" data-source="t11"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Kenaikan terbesar justru di bidang non-teknis: Decision Sciences <b>+<span data-draw="v" data-source="t11" data-field="selisih_pasca_pra" data-where="bidang=Decision Sciences" data-fmt="n1">—</span></b>, Neuroscience <b>+<span data-draw="v" data-source="t11" data-field="selisih_pasca_pra" data-where="bidang=Neuroscience" data-fmt="n1">—</span></b>, Health Professions <b>+<span data-draw="v" data-source="t11" data-field="selisih_pasca_pra" data-where="bidang=Health Professions" data-fmt="n1">—</span></b> per 1.000 karya.</li>
+        <li>Porsi sitasi bidang non-teknis tidak banyak bergeser, tetapi di dalam bidang itu sendiri AI makin sering dipakai.</li>
+      </ul></div>
+    </article>
+  </div>
+</section>
+
+<!-- 04 RQ3 -->
+<section class="sa-sec" id="rq3">
+  <div class="sa-head"><span class="sa-num">04</span><h2><span class="sa-tag">RQ3</span>Kelompok subbidang dan pergeserannya</h2><p>Subbidang yang mengutip paper AI yang sama dihubungkan, lalu dikelompokkan (Louvain). Hasilnya tiga komunitas, K1–K3.</p></div>
+  <div class="sa-answer"><span class="ic">!</span><p>Ada tiga kelompok: <b style="color:#A6D96A">inti teknis</b>, <b style="color:#79B4F0">teknis bersama ilmu saraf dan psikologi</b>, serta <b style="color:#E8684A">keputusan, manajemen, dan sosial</b>. Setelah ChatGPT jaringannya makin rapat dan <b data-draw="v" data-source="t14" data-field="jumlah_subbidang" data-where="status=pindah" data-fmt="n0">—</b> subbidang berpindah kelompok.</p></div>
+  <div class="sa-kpis" id="kpi-komunitas" data-embeddable>
+    <div class="sa-kpi"><span class="v"><span data-draw="v" data-source="t12" data-field="density" data-where="periode=Pra 2016–2022" data-fmt="n2">—</span> → <span data-draw="v" data-source="t12" data-field="density" data-where="periode=Pasca 2023–2026" data-fmt="n2">—</span></span><span class="l">Kerapatan jaringan, sebelum → sesudah</span></div>
+    <div class="sa-kpi"><span class="v"><span data-draw="v" data-source="t12" data-field="modularity_Q" data-where="periode=Pra 2016–2022" data-fmt="n2">—</span> → <span data-draw="v" data-source="t12" data-field="modularity_Q" data-where="periode=Pasca 2023–2026" data-fmt="n2">—</span></span><span class="l">Modularity (di bawah 0,3 = batas kelompok kabur)</span></div>
+    <div class="sa-kpi"><span class="v" data-draw="v" data-source="t14" data-field="jumlah_subbidang" data-where="status=bertahan" data-fmt="n0">—</span><span class="l">Subbidang tetap di kelompoknya</span></div>
+    <div class="sa-kpi"><span class="v" data-draw="v" data-source="t14" data-field="jumlah_subbidang" data-where="status=NMI pra vs pasca (subbidang aktif di keduanya)" data-fmt="n2">—</span><span class="l">Kemiripan kelompok sebelum vs sesudah (NMI, 0–1)</span></div>
+  </div>
+  <div class="sa-grid sa-mt">
+    <article class="sa-card wide" id="jaringan" data-embeddable>
+      <h3>Jaringan subbidang pengutip</h3>
+      <p class="sa-sub">Titik = subbidang (besar = banyak sitasi); garis = <span data-draw="v" data-source="parameter" data-field="nilai" data-where="kunci=backbone_k" data-fmt="n0">—</span> tetangga paling mirip; warna = komunitas. Lingkaran putih = Artificial Intelligence.</p>
+      <div class="sa-seg" role="group" aria-label="Periode jaringan">
+        <button type="button" data-p="semua" aria-pressed="true">2016–2026</button>
+        <button type="button" data-p="pra" aria-pressed="false">Sebelum · 2016–2022</button>
+        <button type="button" data-p="pasca" aria-pressed="false">Sesudah · 2023–2026</button>
+      </div>
+      <div class="sa-svgbox sa-net" data-draw="jaringan" data-source="net_semua_nodes net_semua_edges net_pra_nodes net_pra_edges net_pasca_nodes net_pasca_edges"></div>
+      <div class="sa-comm" data-draw="komunitas" data-source="t13"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>K3 (inti teknis) menguasai <b data-draw="v" data-source="t13" data-field="porsi_sitasi_persen" data-where="periode=semua&amp;kelompok=K3" data-fmt="pct1">—</b> sitasi, tetapi K1 dan K2 berisi jauh lebih banyak subbidang. Pemakai AI tersebar luas walau volumenya kecil-kecil.</li>
+        <li>Subbidang Artificial Intelligence berada di <b data-draw="v" data-source="net_pra_nodes" data-field="kelompok" data-where="Label=Artificial Intelligence" data-fmt="txt">—</b> sebelum ChatGPT lalu pindah ke <b data-draw="v" data-source="net_pasca_nodes" data-field="kelompok" data-where="Label=Artificial Intelligence" data-fmt="txt">—</b>: rujukannya makin mirip dengan inti teknis.</li>
+        <li>Tekan tombol periode untuk melihat perubahan warna titik.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="aliran" data-embeddable>
+      <h3>Aliran anggota kelompok</h3>
+      <p class="sa-sub">Tebal pita = jumlah subbidang. Pita terang = pindah kelompok.</p>
+      <div class="sa-svgbox" data-draw="sankey" data-source="keanggotaan"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Sebagian besar subbidang tetap di kelompoknya, tetapi <b data-draw="v" data-source="t14" data-field="jumlah_subbidang" data-where="status=pindah" data-fmt="n0">—</b> pindah. Perubahannya sedang, bukan total.</li>
+        <li>Pita terang menunjukkan subbidang yang mulai merujuk paper AI yang berbeda dari kelompok lamanya.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="subbidang-pindah" data-embeddable>
+      <h3>Subbidang besar yang pindah</h3>
+      <p class="sa-sub">Diurutkan menurut sitasi.</p>
+      <div class="sa-chips" data-draw="pindah" data-source="subbidang_pindah"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li><b>Artificial Intelligence</b> (<span data-draw="v" data-source="subbidang_pindah" data-field="kelompok_pra" data-row="0" data-fmt="txt">—</span> → <span data-draw="v" data-source="subbidang_pindah" data-field="kelompok_pasca" data-row="0" data-fmt="txt">—</span>) adalah perpindahan terbesar, disusul psikologi kognitif yang ikut masuk inti teknis.</li>
+        <li>Human-Computer Interaction pindah ke kelompok keputusan, manajemen, dan sosial: AI generatif dibahas dari sisi pengguna dan masyarakat.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="sentralitas" data-embeddable>
+      <h3>Bidang penghubung</h3>
+      <p class="sa-sub">Sitasi vs sentralitas eigenvector; besar titik = betweenness (peran sebagai jembatan).</p>
+      <div class="sa-legend"><span><i class="o" style="background:#79B4F0"></i>K1</span><span><i class="o" style="background:#E8684A"></i>K2</span><span><i class="o" style="background:#A6D96A"></i>K3</span></div>
+      <div class="sa-svgbox" data-draw="sentral" data-source="t15"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Decision Sciences banyak mengutip, tetapi eigenvector-nya peringkat <b data-draw="v" data-source="t15" data-field="peringkat_eigenvector" data-where="bidang=Decision Sciences" data-fmt="n0">—</b> dari 26: pola rujukannya khas, berbeda dari bidang lain.</li>
+        <li>Nursing hanya punya <span data-draw="v" data-source="t15" data-field="sitasi" data-where="bidang=Nursing" data-fmt="n0">—</span> sitasi, tetapi betweenness-nya peringkat <b data-draw="v" data-source="t15" data-field="peringkat_betweenness_backbone" data-where="bidang=Nursing" data-fmt="n0">—</b>. Bidang kecil bisa menjadi jembatan penting.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="embedding" data-embeddable>
+      <h3>Dicek dengan metode lain</h3>
+      <p class="sa-sub">node2vec + K-Means, metode yang tidak memakai modularity.</p>
+      <div class="sa-vs">
+        <div class="hi"><span class="t">NMI dengan Louvain</span><span class="n" data-draw="v" data-source="embedding" data-field="NMI_kmeans_vs_louvain" data-row="0" data-fmt="n2">—</span></div>
+        <div class="hi"><span class="t">ARI dengan Louvain</span><span class="n" data-draw="v" data-source="embedding" data-field="ARI_kmeans_vs_louvain" data-row="0" data-fmt="n2">—</span></div>
+      </div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Dua metode yang sangat berbeda menghasilkan pembagian yang mirip. Tiga kelompok itu mencerminkan pola rujukan yang nyata, walaupun batasnya kabur.</li>
+      </ul></div>
+    </article>
+  </div>
+</section>
+
+<!-- 05 RQ4 -->
+<section class="sa-sec" id="rq4">
+  <div class="sa-head"><span class="sa-num">05</span><h2><span class="sa-tag">RQ4</span>Penulis AI paling berpengaruh lintas bidang</h2><p>Skor paper dibagi rata ke semua penulisnya. Dilihat dari dua sisi: total skor dan skor per paper.</p></div>
+  <div class="sa-answer"><span class="ic">!</span><p>Menurut total skor, <b data-draw="v" data-source="t17" data-field="nama" data-where="peringkat_total=1.0" data-fmt="txt">—</b> memimpin. Menurut skor per paper, <b data-draw="v" data-source="penulis_rata" data-field="nama" data-row="0" data-fmt="txt">—</b>. Dua daftar ini <b>hampir tidak beririsan</b>: produktif dan berdampak luas per paper adalah dua hal berbeda.</p></div>
+  <div class="sa-grid">
+    <article class="sa-card" id="peta-penulis" data-embeddable>
+      <h3>Produktif vs efektif</h3>
+      <div class="sa-legend"><span><i class="o" style="background:#F2B134"></i>10 total skor tertinggi</span><span><i class="o" style="background:#6CCFB4"></i>10 skor per paper tertinggi</span></div>
+      <div class="sa-svgbox" data-draw="penulis" data-source="t17 penulis_rata"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Titik kuning di kanan bawah: sangat produktif (<span data-draw="v" data-source="t17" data-field="jumlah_paper" data-where="nama=Witold Pedrycz" data-fmt="n0">—</span> paper untuk Witold Pedrycz), tetapi skor per paper sedang.</li>
+        <li>Titik hijau di kiri atas: sedikit paper, tetapi tiap paper dipakai sangat luas. Kebanyakan dari sistem informasi, bisnis, dan keamanan siber.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="top10-penulis" data-embeddable>
+      <h3>Dua daftar sepuluh besar</h3>
+      <div class="sa-two" data-draw="peringkatPenulis" data-source="t17 penulis_rata"></div>
+    </article>
+    <article class="sa-card" id="negara" data-embeddable>
+      <h3>Asal negara 100 penulis teratas</h3>
+      <p class="sa-sub">Satu kotak = satu penulis.</p>
+      <div style="position:relative" data-draw="negara" data-source="tl10"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Hampir setengahnya (<b data-draw="v" data-source="tl10" data-field="jumlah_penulis_top100" data-where="negara=CN" data-fmt="n0">—</b>) berafiliasi di Tiongkok, jauh di atas Australia (<span data-draw="v" data-source="tl10" data-field="jumlah_penulis_top100" data-where="negara=AU" data-fmt="n0">—</span>) dan Amerika Serikat (<span data-draw="v" data-source="tl10" data-field="jumlah_penulis_top100" data-where="negara=US" data-fmt="n0">—</span>).</li>
+        <li>Belum ada penulis berafiliasi Indonesia di seratus besar. Ini peluang sekaligus pekerjaan rumah.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="penulis-pra-pasca" data-embeddable>
+      <h3>Sepuluh besar sebelum → sesudah ChatGPT</h3>
+      <div class="sa-legend"><span><i style="background:#6CCFB4"></i>Naik</span><span><i style="background:#79B4F0"></i>Turun/tetap</span><span><i class="ln" style="border-color:#E8684A"></i>Keluar</span><span><i class="ln" style="border-color:#F2B134"></i>Masuk</span></div>
+      <div class="sa-svgbox" data-draw="slope_penulis" data-source="tl11"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li><b data-draw="v" data-source="tl11" data-field="nama" data-where="peringkat_dalam_periode=1.0&amp;periode=Pra (2016–2022)" data-fmt="txt">—</b> memimpin sebelum ChatGPT tetapi keluar dari sepuluh besar sesudahnya.</li>
+        <li><b data-draw="v" data-source="tl11" data-field="nama" data-where="peringkat_dalam_periode=1.0&amp;periode=Pasca (2023–2026%2C parsial)" data-fmt="txt">—</b> naik ke posisi pertama. Sebagian besar nama lain bertahan: penulis berpengaruh cenderung tetap berpengaruh.</li>
+      </ul></div>
+    </article>
+  </div>
+</section>
+
+<!-- 06 RQ5 -->
+<section class="sa-sec" id="rq5">
+  <div class="sa-head"><span class="sa-num">06</span><h2><span class="sa-tag">RQ5</span>Bisakah paper bintang ditebak sejak dini?</h2><p>Model dilatih pada tahun lama dan diuji pada tahun yang lebih baru, hanya dengan data dua tahun pertama setelah paper terbit.</p></div>
+  <div class="sa-answer"><span class="ic">!</span><p><b>Bisa.</b> LightGBM mencapai PR-AUC <b data-draw="v" data-source="t19" data-field="PR_AUC" data-row="3" data-fmt="n3">—</b>, jauh di atas sitasi awal saja (<b data-draw="v" data-source="t19" data-field="PR_AUC" data-row="0" data-fmt="n3">—</b>). Sinyal terkuat: sitasi tahun pertama dan <b>keragaman pengutip awal</b>.</p></div>
+  <div class="sa-grid">
+    <article class="sa-card" id="tugas-a" data-embeddable>
+      <h3>Tugas A · Menebak calon bintang</h3>
+      <p class="sa-sub">PR-AUC pada paper 2021–2022. Titik = nilai, garis = IK 95%, garis putus = tebakan acak.</p>
+      <div class="sa-ci" data-draw="tugasA" data-source="t19"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Rumus skor RQ1 saja sudah kuat (<span data-draw="v" data-source="t19" data-field="PR_AUC" data-row="1" data-fmt="n3">—</span>). LightGBM menambah <b data-draw="v" data-source="t19" data-field="PR_AUC" data-row="4" data-fmt="n3">—</b>: kecil, tetapi intervalnya tidak menyentuh nol.</li>
+        <li>Menambahkan keragaman pengutip awal jauh lebih membantu daripada hanya menghitung sitasi.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="presisi-100" data-embeddable>
+      <h3>Dari 100 tebakan teratas, berapa yang benar?</h3>
+      <p class="sa-sub">Hijau = benar menjadi bintang, merah = meleset.</p>
+      <div class="sa-hits" data-draw="presisi" data-source="t19"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Jika daftar pantauan dibatasi 100 paper, hampir semua pilihan model tepat. Model berguna untuk <b>menyaring</b> paper yang perlu dibaca lebih dulu.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="tugas-c" data-embeddable>
+      <h3>Tugas C · Bidang mana yang akan mulai mengutip?</h3>
+      <p class="sa-sub">Average precision pada uji 2023, lalu ketepatan 10 rekomendasi teratas per subbidang.</p>
+      <div class="sa-ci" data-draw="tugasC" data-source="t20"></div>
+      <p class="sa-sub sa-mt">Presisi 10 rekomendasi teratas</p>
+      <div class="sa-ci" data-draw="tugasC10" data-source="t20"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Model terpilih <b><span data-draw="v" data-source="ap_kali" data-fmt="n1">—</span> kali</b> lebih tepat daripada sekadar merekomendasikan paper populer.</li>
+        <li>Sekitar separuh dari 10 rekomendasi per subbidang benar terjadi. Neuroscience, Decision Sciences, dan Psychology paling cepat mengadopsi; survei model bahasa besar paling sering direkomendasikan.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="tugas-d" data-embeddable>
+      <h3>Tugas D · Proyeksi sitasi non-teknis per topik</h3>
+      <div class="sa-legend"><span><i class="o" style="background:#79B4F0"></i>1 tahun ke depan</span><span><i class="o" style="background:#F2B134"></i>2 tahun ke depan</span><span>WAPE, makin kiri makin baik</span></div>
+      <div class="sa-svgbox" style="min-height:200px" data-draw="tugasD" data-source="t21"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>LightGBM paling akurat: galatnya <b data-draw="v" data-source="t21" data-field="WAPE (%) h=1" data-where="model=LightGBM" data-fmt="pct1">—</b> untuk 1 tahun, dibanding <span data-draw="v" data-source="t21" data-field="WAPE (%) h=1" data-where="model=Naif (tidak berubah)" data-fmt="pct1">—</span> jika dianggap tidak berubah.</li>
+        <li>Untuk 2 tahun, model tren sederhana meleset jauh. Pertumbuhan sitasi topik AI tidak lurus.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="topik-tumbuh" data-embeddable>
+      <h3>Topik dengan proyeksi tumbuh tercepat</h3>
+      <p class="sa-sub">Pertumbuhan sitasi non-teknis 2025 → 2027 menurut proyeksi.</p>
+      <div class="sa-bars" data-draw="topik" data-source="tl14"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li><b data-draw="v" data-source="tl14" data-field="topik" data-row="0" data-fmt="txt">—</b> diproyeksikan tumbuh paling cepat (+<span data-draw="v" data-source="tl14" data-field="tumbuh_2025_2027_persen" data-row="0" data-fmt="n0">—</span>%). Pendidikan dan kesehatan adalah gelombang adopsi berikutnya.</li>
+        <li>Ini daftar pantauan, bukan kepastian.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="calon-bintang" data-embeddable>
+      <h3>Calon bintang terbitan 2023–2024</h3>
+      <p class="sa-sub">Enam paper dengan peluang tertinggi menurut model akhir.</p>
+      <div class="sa-cands" data-draw="calon" data-source="calon_bintang"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Semuanya tinjauan atau survei yang sejak tahun pertama sudah dikutip puluhan subbidang. Polanya sama dengan para juara RQ1.</li>
+      </ul></div>
+    </article>
+  </div>
+</section>
+
+<!-- 07 KETAHANAN -->
+<section class="sa-sec" id="ketahanan">
+  <div class="sa-head"><span class="sa-num">07</span><h2>Apakah hasilnya tetap jika aturan diganti?</h2><p>Analisis diulang dengan aturan lain untuk melihat bagian mana yang kokoh dan mana yang sensitif.</p></div>
+  <div class="sa-answer"><span class="ic">✓</span><p>Peringkat paper dan urutan bidang <b>tetap kokoh</b>. Yang sensitif hanya komposisi anggota komunitas.</p></div>
+  <div class="sa-grid">
+    <article class="sa-card wide" id="uji-ketahanan" data-embeddable>
+      <h3>Hasil empat uji</h3>
+      <div class="sa-ujis" data-draw="uji" data-source="t22"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Memasukkan self-citation, melepas filter tipe, atau membuang jurnal non-AI hampir tidak mengubah sepuluh besar paper.</li>
+        <li>Mengganti cara proyeksi jaringan mengubah anggota komunitas (NMI rendah). Kesimpulan RQ3 dibaca sebagai pola umum, bukan batas yang pasti.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="kestabilan" data-embeddable>
+      <h3>Kestabilan peringkat antartahun</h3>
+      <p class="sa-sub">Kendall τ-b antara peringkat dua tahun berurutan (1 = sama persis).</p>
+      <div class="sa-svgbox" data-draw="kestabilan" data-source="kestabilan"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Urutan bidang hampir tidak pernah berubah (τ-b di atas 0,9).</li>
+        <li>Peringkat paper awalnya acak (<span data-draw="v" data-source="kestabilan" data-field="tau_b" data-where="jenis=paper&amp;tahun_b=2017" data-fmt="n2">—</span>) lalu makin stabil (<span data-draw="v" data-source="kestabilan" data-field="tau_b" data-where="jenis=paper&amp;tahun_b=2025" data-fmt="n2">—</span>). Paper butuh waktu sebelum pengaruhnya terlihat jelas.</li>
+      </ul></div>
+    </article>
+    <article class="sa-card" id="self-citation" data-embeddable>
+      <h3>Jurnal paling terdampak self-citation</h3>
+      <p class="sa-sub">Persentase relasi yang dibuang karena self-citation.</p>
+      <div class="sa-bars" data-draw="selfcit" data-source="tl15"></div>
+      <div class="sa-why"><span class="k">Artinya</span><ul>
+        <li>Di beberapa jurnal, sekitar satu dari lima sitasi adalah self-citation. Membuangnya membuat perbandingan antarjurnal lebih adil.</li>
+      </ul></div>
+    </article>
+  </div>
+</section>
+
+<!-- 08 KESIMPULAN -->
+<section class="sa-sec" id="kesimpulan">
+  <div class="sa-head"><span class="sa-num">08</span><h2>Kesimpulan</h2><p>Jawaban singkat untuk kelima pertanyaan.</p></div>
+  <div class="sa-answers">
+    <article class="sa-ans" style="--c:#F2B134"><span class="q">RQ1 · Paper</span><h4>Survei dan tinjauan lebih berpengaruh lintas bidang daripada paper algoritma.</h4><p>Juaranya <b data-draw="v" data-source="t04" data-field="judul" data-row="0" data-fmt="txt">—</b>. Faster R-CNN yang sitasinya terbanyak hanya di peringkat <b data-draw="v" data-source="t06" data-field="peringkat_utama" data-row="0" data-fmt="n0">—</b>.</p></article>
+    <article class="sa-ans" style="--c:#79B4F0"><span class="q">RQ2 · Bidang</span><h4>Peta bidang tetap; intensitas non-teknis yang melonjak.</h4><p>Computer Science dan Engineering dominan dan perubahannya melanjutkan tren lama. Engagement rate Decision Sciences, Neuroscience, dan Health Professions naik paling tajam.</p></article>
+    <article class="sa-ans" style="--c:#A6D96A"><span class="q">RQ3 · Komunitas</span><h4>Tiga kelompok dengan batas kabur, makin rapat setelah ChatGPT.</h4><p><b data-draw="v" data-source="t14" data-field="jumlah_subbidang" data-where="status=pindah" data-fmt="n0">—</b> subbidang pindah, termasuk Artificial Intelligence yang bergabung ke inti teknis.</p></article>
+    <article class="sa-ans" style="--c:#6CCFB4"><span class="q">RQ4 · Penulis</span><h4>Produktif tidak sama dengan berdampak luas per paper.</h4><p><b data-draw="v" data-source="t17" data-field="nama" data-where="peringkat_total=1.0" data-fmt="txt">—</b> unggul dalam total skor, <b data-draw="v" data-source="penulis_rata" data-field="nama" data-row="0" data-fmt="txt">—</b> dalam skor per paper. Tiongkok mendominasi seratus besar.</p></article>
+    <article class="sa-ans" style="--c:#B79CE8"><span class="q">RQ5 · Prediksi</span><h4>Calon bintang bisa ditebak dari dua tahun pertama.</h4><p>Kuncinya sitasi tahun pertama dan keragaman pengutip awal. Model juga bisa menebak bidang mana yang akan mulai memakai sebuah paper.</p></article>
+    <article class="sa-ans" style="--c:#E7E1D3"><span class="q">Ketahanan</span><h4>Hasil peringkat tahan uji.</h4><p>Peringkat paper dan bidang tetap saat aturan diganti; hanya komposisi komunitas yang sensitif.</p></article>
+  </div>
+  <div class="sa-limits" id="keterbatasan">
+    <div><b>Bukan sebab-akibat</b>Perbandingan sebelum–sesudah ChatGPT bersifat deskriptif; 2026 belum lengkap.</div>
+    <div><b>Bergantung pada OpenAlex</b>Bidang, tipe karya, dan afiliasi mengikuti metadata OpenAlex; konferensi AI belum diukur.</div>
+    <div><b>Sitasi ≠ isi</b>Sitasi dibaca sebagai tanda pemakaian, bukan bukti pengaruh substantif.</div>
+    <div><b>Ke depan</b>Tambah konferensi AI, ulangi setelah 2026 lengkap, dan perluas ke institusi serta negara, termasuk Indonesia.</div>
+  </div>
+  <footer class="sa-foot">
+    <p>Sumber data: OpenAlex (dibekukan 5 November 2026) dan SCImago Journal Rank 2025. Tahun 2026 belum lengkap.</p>
+    <p>Ikhsan Tri Yogatama · Irfan Adi Nugroho · Ichlasul Amal Al Ulil Haq · Bambang Widoyono · Program Studi Sains Data, Universitas Sebelas Maret</p>
+  </footer>
+</section>
+
+</main>
+</div>
+<script src="alat.js"></script>
+<script src="g1.js"></script>
+<script src="g2.js"></script>
+<script src="g3.js"></script>

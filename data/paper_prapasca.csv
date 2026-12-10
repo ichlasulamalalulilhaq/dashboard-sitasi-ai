@@ -1,0 +1,21 @@
+periode,id,nama,rerata_skor,tahun_aktif,peringkat_dalam_periode
+"Pasca (2023–2026, parsial)",W1689711448,LSTM: A Search Space Odyssey,4.136849792899499,4,1.0
+"Pasca (2023–2026, parsial)",W2969625533,"Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy",4.066285452291281,4,2.0
+"Pasca (2023–2026, parsial)",W2907492528,A Comprehensive Survey on Graph Neural Networks,4.031283291406052,4,3.0
+"Pasca (2023–2026, parsial)",W2962949934,Recent advances in convolutional neural networks,3.8708139599594693,4,4.0
+"Pasca (2023–2026, parsial)",W4360620450,"Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy",3.857004464325566,4,5.0
+"Pasca (2023–2026, parsial)",W4285585446,"Metaverse beyond the hype: Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy",3.756042385404823,4,6.0
+"Pasca (2023–2026, parsial)",W3168997536,"A Survey of Convolutional Neural Networks: Analysis, Applications, and Prospects",3.700118866871895,4,7.0
+"Pasca (2023–2026, parsial)",W2987201163,A comparative analysis of gradient boosting algorithms,3.6777832808380273,4,8.0
+"Pasca (2023–2026, parsial)",W4391136507,A Survey on Evaluation of Large Language Models,3.6693753532062447,3,9.0
+"Pasca (2023–2026, parsial)",W2619383789,Multimodal Machine Learning: A Survey and Taxonomy,3.6675843019813303,4,10.0
+Pra (2016–2022),W2907492528,A Comprehensive Survey on Graph Neural Networks,3.590531267244714,3,1.0
+Pra (2016–2022),W1689711448,LSTM: A Search Space Odyssey,3.2462163809574096,7,2.0
+Pra (2016–2022),W2934302500,"Artificial intelligence for decision making in the era of Big Data – evolution, challenges and research agenda",2.927934483550766,4,3.0
+Pra (2016–2022),W3033915435,Impact of digital surge during Covid-19 pandemic: A viewpoint on research and practice,2.9041747782031013,3,4.0
+Pra (2016–2022),W2565516711,A survey of deep neural network architectures and their applications,2.8247218090160313,6,5.0
+Pra (2016–2022),W2962949934,Recent advances in convolutional neural networks,2.77725777721367,6,6.0
+Pra (2016–2022),W2288560581,A Robust Regularization Path Algorithm for $\nu $ -Support Vector Classification,2.75633515189744,3,7.0
+Pra (2016–2022),W2962730651,OpenPose: Realtime Multi-Person 2D Pose Estimation Using Part Affinity Fields,2.741018934662534,4,8.0
+Pra (2016–2022),W3120338070,Large group activity security risk assessment and risk early warning based on random forest algorithm,2.7064671153814572,2,9.0
+Pra (2016–2022),W3128415798,Fuzzy-set Qualitative Comparative Analysis (fsQCA): Guidelines for research practice in Information Systems and marketing,2.6918024929202002,2,10.0

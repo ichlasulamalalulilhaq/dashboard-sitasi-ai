@@ -1,0 +1,10 @@
+kode,pemeriksaan,jumlah_relasi,persen_dari_mentah
+raw,Relasi sitasi mentah hasil scraping,6566321,100.0
+invalid_id,ID kosong / paper dikutip tidak ada di daftar artikel AI,0,0.0
+duplicate,Pasangan pengutip–dikutip ganda,2342,0.0356668521079003
+invalid_year,Tahun pengutip di luar 2016–2026 atau lebih awal dari paper yang dikutip,33149,0.5048336808389355
+missing_field,Bidang/subbidang pengutip kosong,15629,0.23801760529221766
+unknown_authors,Salah satu karya tanpa ID penulis (self-citation tak bisa dicek),111721,1.7014245876800722
+self_citation,Self-citation (ada ID penulis yang sama),588126,8.95670497985097
+tipe_tidak_diizinkan,Tipe karya pengutip di luar article/review/book-chapter/conference-paper,235075,3.5800107853393093
+retained,Relasi bersih yang dianalisis,5580279,84.98334150889059

@@ -1,0 +1,11 @@
+kunci,nilai,keterangan,asal
+ambang_sitasi_p90,124,Ambang sitasi persentil 90 untuk kuadran paper,Hasil analisis
+median_rs,0.442,Median Rao–Stirling untuk kuadran paper,Hasil analisis
+min_sitasi_peringkat,50,Sitasi minimal agar paper masuk peringkat utama,Pengaturan analisis
+bootstrap,1000,Ulangan bootstrap untuk interval Rao–Stirling,Pengaturan analisis
+backbone_k,5,Tetangga terkuat per subbidang pada backbone jaringan,Pengaturan analisis
+min_paper_penulis,3,Paper minimal agar penulis masuk peringkat rata-rata per paper,Pengaturan analisis
+min_kredit_penulis,50,Kredit sitasi minimal untuk peringkat rata-rata per paper,Pengaturan analisis
+min_sitasi_tahunan,20,Sitasi minimal per tahun untuk perbandingan pra–pasca,Pengaturan analisis
+seed,42,"Seed acak (bootstrap, Louvain, node2vec)",Pengaturan analisis
+dimensi_embedding,32,Dimensi vektor node2vec,Pengaturan analisis

@@ -1,0 +1,11 @@
+judul,tahun_terbit,sitasi,rao_stirling,n_subbidang,peringkat_semua_paper,peringkat_utama
+Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks,2016,66505.0,0.34555828350462914,185,111.0,74.0
+"DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs",2017,20835.0,0.41514292036464195,132,105.0,72.0
+SegNet: A Deep Convolutional Encoder-Decoder Architecture for Image Segmentation,2017,18458.0,0.4705768056267332,131,50.0,32.0
+Fully Convolutional Networks for Semantic Segmentation,2016,13262.0,0.4754547175190193,145,71.0,45.0
+Squeeze-and-Excitation Networks,2019,13061.0,0.49914828748234114,128,51.0,33.0
+A Comprehensive Survey on Graph Neural Networks,2020,11128.0,0.695256357636232,155,1.0,1.0
+Focal Loss for Dense Object Detection,2018,10377.0,0.4881997958943767,143,80.0,53.0
+Enriching Word Vectors with Subword Information,2017,8623.0,0.4696491819821235,112,116.0,78.0
+LSTM: A Search Space Odyssey,2016,6408.0,0.7591077944786122,144,4.0,3.0
+Federated Machine Learning,2019,6211.0,0.39494610119516754,97,419.0,287.0

@@ -1,0 +1,258 @@
+subbidang,bidang,sitasi,kelompok_semua,kelompok_pra,kelompok_pasca
+Agronomy and Crop Science,Agricultural and Biological Sciences,445.0,K1,K1,K1
+Animal Science and Zoology,Agricultural and Biological Sciences,415.0,K1,K3,K1
+Aquatic Science,Agricultural and Biological Sciences,445.0,K1,K1,K1
+"Ecology, Evolution, Behavior and Systematics",Agricultural and Biological Sciences,756.0,K1,K1,K1
+Food Science,Agricultural and Biological Sciences,4342.0,K2,K2,K2
+Forestry,Agricultural and Biological Sciences,178.0,K2,K2,K2
+General Agricultural and Biological Sciences,Agricultural and Biological Sciences,1126.0,K2,K2,K2
+Horticulture,Agricultural and Biological Sciences,10.0,K2,K2,K2
+Insect Science,Agricultural and Biological Sciences,577.0,K3,K1,K3
+Plant Science,Agricultural and Biological Sciences,61486.0,K3,K3,K3
+Soil Science,Agricultural and Biological Sciences,1402.0,K1,K1,K1
+Archeology (arts and humanities),Arts and Humanities,1359.0,K3,K3,K3
+Archeology,Arts and Humanities,606.0,K1,K2,K1
+Classics,Arts and Humanities,26.0,K2,K2,K2
+Conservation,Arts and Humanities,746.0,K2,K2,K2
+General Arts and Humanities,Arts and Humanities,36.0,K2,K2,K2
+History and Philosophy of Science,Arts and Humanities,2814.0,K2,K2,K2
+History,Arts and Humanities,186.0,K2,K2,K2
+Language and Linguistics,Arts and Humanities,19379.0,K2,K2,K2
+Literature and Literary Theory,Arts and Humanities,4160.0,K2,K2,K2
+Museology,Arts and Humanities,1223.0,K2,K2,K2
+Music,Arts and Humanities,387.0,K2,K2,K2
+Philosophy,Arts and Humanities,3341.0,K2,K2,K2
+Religious studies,Arts and Humanities,197.0,K2,K2,K2
+Visual Arts and Performing Arts,Arts and Humanities,2429.0,K2,K2,K2
+Aging,"Biochemistry, Genetics and Molecular Biology",75.0,K3,K3,K3
+Biochemistry,"Biochemistry, Genetics and Molecular Biology",13.0,K1,K3,K1
+Biophysics,"Biochemistry, Genetics and Molecular Biology",6290.0,K3,K3,K3
+Biotechnology,"Biochemistry, Genetics and Molecular Biology",159.0,K1,K1,K1
+Cancer Research,"Biochemistry, Genetics and Molecular Biology",1677.0,K1,K1,K1
+Cell Biology,"Biochemistry, Genetics and Molecular Biology",481.0,K3,K3,K3
+Clinical Biochemistry,"Biochemistry, Genetics and Molecular Biology",155.0,K1,K1,K1
+Developmental Biology,"Biochemistry, Genetics and Molecular Biology",169.0,K3,K3,K1
+Endocrinology,"Biochemistry, Genetics and Molecular Biology",35.0,K1,K1,K1
+Genetics,"Biochemistry, Genetics and Molecular Biology",2235.0,K1,K1,K1
+Molecular Biology,"Biochemistry, Genetics and Molecular Biology",33817.0,K1,K1,K1
+Molecular Medicine,"Biochemistry, Genetics and Molecular Biology",378.0,K1,K1,K1
+Physiology,"Biochemistry, Genetics and Molecular Biology",24.0,K1,K1,K1
+Structural Biology,"Biochemistry, Genetics and Molecular Biology",559.0,K3,K3,K3
+Accounting,"Business, Management and Accounting",18199.0,K2,K2,K2
+Business and International Management,"Business, Management and Accounting",817.0,K2,K2,K2
+Industrial relations,"Business, Management and Accounting",131.0,K2,K2,K2
+Management Information Systems,"Business, Management and Accounting",28195.0,K2,K2,K2
+Management of Technology and Innovation,"Business, Management and Accounting",13291.0,K2,K2,K2
+Marketing,"Business, Management and Accounting",20163.0,K2,K2,K2
+Organizational Behavior and Human Resource Management,"Business, Management and Accounting",20544.0,K2,K2,K2
+Strategy and Management,"Business, Management and Accounting",29828.0,K2,K2,K2
+"Tourism, Leisure and Hospitality Management","Business, Management and Accounting",291.0,K2,K2,K2
+Bioengineering,Chemical Engineering,48.0,K1,K2,K1
+Catalysis,Chemical Engineering,470.0,K1,K1,K1
+Chemical Health and Safety,Chemical Engineering,60.0,K3,K2,K3
+Filtration and Separation,Chemical Engineering,3.0,K1,tidak aktif,K1
+Fluid Flow and Transfer Processes,Chemical Engineering,791.0,K1,K1,K1
+Process Chemistry and Technology,Chemical Engineering,68.0,K1,K1,K1
+Analytical Chemistry,Chemistry,7820.0,K1,K1,K1
+Electrochemistry,Chemistry,80.0,K1,K1,K3
+Inorganic Chemistry,Chemistry,289.0,K1,K1,K1
+Organic Chemistry,Chemistry,488.0,K1,K1,K1
+Physical and Theoretical Chemistry,Chemistry,162.0,K1,K1,K1
+Spectroscopy,Chemistry,826.0,K1,K1,K3
+Artificial Intelligence,Computer Science,1004259.0,K3,K2,K3
+Computational Theory and Mathematics,Computer Science,129750.0,K1,K1,K1
+Computer Graphics and Computer-Aided Design,Computer Science,5545.0,K2,K3,K2
+Computer Networks and Communications,Computer Science,252038.0,K1,K1,K1
+Computer Science Applications,Computer Science,16418.0,K2,K2,K2
+Computer Vision and Pattern Recognition,Computer Science,873049.0,K3,K3,K3
+Hardware and Architecture,Computer Science,11890.0,K3,K3,K3
+Human-Computer Interaction,Computer Science,40091.0,K2,K3,K2
+Information Systems,Computer Science,217754.0,K2,K2,K2
+Signal Processing,Computer Science,76796.0,K3,K3,K3
+Software,Computer Science,5555.0,K3,K3,K3
+General Decision Sciences,Decision Sciences,1841.0,K2,K2,K2
+Information Systems and Management,Decision Sciences,27998.0,K2,K2,K2
+Management Science and Operations Research,Decision Sciences,231877.0,K2,K2,K2
+"Statistics, Probability and Uncertainty",Decision Sciences,14875.0,K2,K2,K2
+General Dentistry,Dentistry,32.0,K2,K2,K2
+Oral Surgery,Dentistry,3514.0,K3,K3,K3
+Orthodontics,Dentistry,436.0,K3,K3,K3
+Periodontics,Dentistry,159.0,K3,K3,K1
+Atmospheric Science,Earth and Planetary Sciences,5119.0,K3,K3,K3
+Earth-Surface Processes,Earth and Planetary Sciences,1332.0,K3,K3,K3
+Geochemistry and Petrology,Earth and Planetary Sciences,641.0,K1,K1,K1
+Geology,Earth and Planetary Sciences,6090.0,K3,K3,K3
+Geophysics,Earth and Planetary Sciences,3194.0,K3,K3,K3
+Oceanography,Earth and Planetary Sciences,5559.0,K3,K3,K3
+Paleontology,Earth and Planetary Sciences,140.0,K3,K3,K1
+Space and Planetary Science,Earth and Planetary Sciences,180.0,K3,K3,K3
+Economics and Econometrics,"Economics, Econometrics and Finance",18273.0,K2,K2,K2
+Finance,"Economics, Econometrics and Finance",8271.0,K2,K2,K2
+"General Economics, Econometrics and Finance","Economics, Econometrics and Finance",2628.0,K2,K2,K2
+Energy Engineering and Power Technology,Energy,2577.0,K1,K1,K1
+Fuel Technology,Energy,281.0,K1,K3,K1
+General Energy,Energy,184.0,K2,K2,K2
+Nuclear Energy and Engineering,Energy,2.0,K2,tidak aktif,K1
+"Renewable Energy, Sustainability and the Environment",Energy,9604.0,K1,K1,K1
+Aerospace Engineering,Engineering,134560.0,K3,K3,K3
+Architecture,Engineering,2773.0,K2,K2,K2
+Automotive Engineering,Engineering,74638.0,K3,K3,K3
+Biomedical Engineering,Engineering,139584.0,K3,K3,K3
+Building and Construction,Engineering,55283.0,K1,K2,K1
+Civil and Structural Engineering,Engineering,66948.0,K3,K3,K3
+Computational Mechanics,Engineering,44319.0,K3,K3,K3
+Control and Systems Engineering,Engineering,413155.0,K3,K3,K3
+Electrical and Electronic Engineering,Engineering,165058.0,K1,K1,K1
+General Engineering,Engineering,22.0,K2,K2,K3
+Industrial and Manufacturing Engineering,Engineering,130924.0,K3,K3,K3
+Mechanical Engineering,Engineering,70365.0,K3,K3,K3
+Mechanics of Materials,Engineering,15054.0,K3,K3,K3
+Media Technology,Engineering,83992.0,K3,K3,K3
+Ocean Engineering,Engineering,40141.0,K3,K3,K3
+"Safety, Risk, Reliability and Quality",Engineering,30445.0,K3,K3,K3
+Ecological Modeling,Environmental Science,1059.0,K1,K1,K1
+Ecology,Environmental Science,8097.0,K3,K3,K3
+Environmental Chemistry,Environmental Science,1201.0,K1,K1,K1
+Environmental Engineering,Environmental Science,30925.0,K1,K1,K1
+Global and Planetary Change,Environmental Science,10576.0,K1,K1,K1
+"Health, Toxicology and Mutagenesis",Environmental Science,2125.0,K3,K1,K3
+"Management, Monitoring, Policy and Law",Environmental Science,7088.0,K3,K3,K3
+Nature and Landscape Conservation,Environmental Science,650.0,K1,K1,K1
+Pollution,Environmental Science,3285.0,K3,K3,K3
+Waste Management and Disposal,Environmental Science,4292.0,K1,K1,K1
+Water Science and Technology,Environmental Science,9246.0,K3,K3,K3
+Complementary and Manual Therapy,Health Professions,68.0,K1,K1,K1
+Emergency Medical Services,Health Professions,2339.0,K1,K1,K1
+General Health Professions,Health Professions,4333.0,K2,K2,K2
+Health Information Management,Health Professions,34264.0,K1,K1,K1
+Medical Laboratory Technology,Health Professions,208.0,K1,K1,K1
+Occupational Therapy,Health Professions,3831.0,K3,K3,K3
+Pharmacy,Health Professions,335.0,K1,K2,K1
+"Physical Therapy, Sports Therapy and Rehabilitation",Health Professions,2735.0,K1,K1,K2
+Radiological and Ultrasound Technology,Health Professions,4001.0,K3,K3,K3
+Speech and Hearing,Health Professions,810.0,K2,K3,K2
+Applied Microbiology and Biotechnology,Immunology and Microbiology,189.0,K2,K1,K2
+Immunology,Immunology and Microbiology,292.0,K3,K3,K3
+Microbiology,Immunology and Microbiology,433.0,K1,K1,K1
+Parasitology,Immunology and Microbiology,86.0,K3,K3,K1
+Virology,Immunology and Microbiology,315.0,K1,K1,K3
+Biomaterials,Materials Science,1045.0,K1,K1,K1
+Ceramics and Composites,Materials Science,89.0,K1,K3,K1
+"Electronic, Optical and Magnetic Materials",Materials Science,2429.0,K1,K1,K1
+General Materials Science,Materials Science,22.0,K1,K1,K1
+Materials Chemistry,Materials Science,15397.0,K1,K1,K1
+Metals and Alloys,Materials Science,74.0,K1,K2,K1
+Polymers and Plastics,Materials Science,1158.0,K1,K1,K1
+"Surfaces, Coatings and Films",Materials Science,250.0,K1,K1,K1
+Algebra and Number Theory,Mathematics,52.0,K1,K1,K1
+Applied Mathematics,Mathematics,5287.0,K1,K1,K1
+Computational Mathematics,Mathematics,6432.0,K3,K1,K3
+Discrete Mathematics and Combinatorics,Mathematics,204.0,K1,K1,K1
+Geometry and Topology,Mathematics,1789.0,K3,K3,K1
+Mathematical Physics,Mathematics,1337.0,K3,K1,K3
+Modeling and Simulation,Mathematics,6299.0,K1,K1,K1
+Numerical Analysis,Mathematics,2293.0,K1,K1,K1
+Statistics and Probability,Mathematics,20302.0,K1,K1,K1
+Theoretical Computer Science,Mathematics,65.0,K1,K2,K1
+Anatomy,Medicine,7.0,K2,K2,K2
+Anesthesiology and Pain Medicine,Medicine,420.0,K1,K3,K1
+Biochemistry (medical),Medicine,128.0,K1,K1,K1
+Biochemistry,Medicine,31.0,K1,K1,K1
+Cardiology and Cardiovascular Medicine,Medicine,18643.0,K1,K1,K3
+Clinical Neurology,Medicine,1616.0,K3,K3,K3
+Complementary and alternative medicine,Medicine,1190.0,K3,K3,K3
+Critical Care and Intensive Care Medicine,Medicine,472.0,K3,K3,K3
+Dermatology,Medicine,398.0,K3,K3,K3
+Emergency Medicine,Medicine,503.0,K1,K1,K1
+"Endocrinology, Diabetes and Metabolism",Medicine,1883.0,K3,K3,K3
+Epidemiology,Medicine,3812.0,K1,K1,K1
+Family Practice,Medicine,211.0,K2,K1,K2
+Gastroenterology,Medicine,562.0,K3,K3,K3
+Genetics (clinical),Medicine,276.0,K1,K1,K3
+Genetics,Medicine,101.0,K1,K1,K1
+Geriatrics and Gerontology,Medicine,224.0,K1,K1,K2
+Health Informatics,Medicine,19504.0,K2,K2,K2
+Hematology,Medicine,192.0,K1,K1,K1
+Hepatology,Medicine,279.0,K1,K1,K1
+Immunology and Allergy,Medicine,83.0,K1,K3,K1
+Infectious Diseases,Medicine,1441.0,K1,K1,K1
+Internal Medicine,Medicine,91.0,K1,K1,K3
+Microbiology (medical),Medicine,3.0,K1,tidak aktif,K1
+Nephrology,Medicine,389.0,K1,K1,K1
+Neurology,Medicine,758.0,K1,K1,K1
+Obstetrics and Gynecology,Medicine,275.0,K1,K1,K1
+Oncology,Medicine,15023.0,K3,K3,K3
+Ophthalmology,Medicine,431.0,K3,K3,K3
+Orthopedics and Sports Medicine,Medicine,1622.0,K1,K1,K1
+Otorhinolaryngology,Medicine,384.0,K3,K3,K1
+Pathology and Forensic Medicine,Medicine,889.0,K3,K3,K1
+"Pediatrics, Perinatology and Child Health",Medicine,756.0,K1,K1,K3
+Pharmacology (medical),Medicine,405.0,K1,K1,K1
+Pharmacology,Medicine,153.0,K1,K1,K1
+Physiology (medical),Medicine,3547.0,K1,K1,K2
+Physiology,Medicine,1820.0,K1,K1,K1
+Psychiatry and Mental health,Medicine,12896.0,K1,K1,K1
+"Public Health, Environmental and Occupational Health",Medicine,7353.0,K2,K1,K2
+Pulmonary and Respiratory Medicine,Medicine,5598.0,K1,K1,K1
+"Radiology, Nuclear Medicine and Imaging",Medicine,56729.0,K3,K3,K3
+Rehabilitation,Medicine,2882.0,K1,K1,K2
+Reproductive Medicine,Medicine,568.0,K3,K3,K3
+Rheumatology,Medicine,487.0,K3,K3,K3
+Surgery,Medicine,5308.0,K3,K3,K3
+Transplantation,Medicine,55.0,K1,K1,K1
+Urology,Medicine,153.0,K3,K3,K3
+Behavioral Neuroscience,Neuroscience,59.0,K1,K1,K2
+Biological Psychiatry,Neuroscience,17.0,K1,K2,K1
+Cellular and Molecular Neuroscience,Neuroscience,1192.0,K3,K3,K3
+Cognitive Neuroscience,Neuroscience,81467.0,K1,K1,K1
+Developmental Neuroscience,Neuroscience,49.0,K1,K2,K3
+Endocrine and Autonomic Systems,Neuroscience,104.0,K1,K1,K3
+Neurology,Neuroscience,18837.0,K3,K3,K3
+Sensory Systems,Neuroscience,268.0,K1,K1,K1
+"Issues, ethics and legal aspects",Nursing,64.0,K2,K2,K2
+Leadership and Management,Nursing,58.0,K2,K2,K2
+Nutrition and Dietetics,Nursing,450.0,K1,K1,K1
+Research and Theory,Nursing,87.0,K2,K2,K2
+Drug Discovery,"Pharmacology, Toxicology and Pharmaceutics",8.0,K1,K1,K1
+Pharmaceutical Science,"Pharmacology, Toxicology and Pharmaceutics",258.0,K1,K1,K1
+Pharmacology,"Pharmacology, Toxicology and Pharmaceutics",213.0,K2,K2,K2
+Toxicology,"Pharmacology, Toxicology and Pharmaceutics",655.0,K2,K2,K1
+Acoustics and Ultrasonics,Physics and Astronomy,824.0,K3,K3,K3
+Astronomy and Astrophysics,Physics and Astronomy,3425.0,K3,K3,K3
+"Atomic and Molecular Physics, and Optics",Physics and Astronomy,3655.0,K3,K3,K3
+Condensed Matter Physics,Physics and Astronomy,3644.0,K1,K1,K1
+Instrumentation,Physics and Astronomy,1506.0,K3,K3,K3
+Nuclear and High Energy Physics,Physics and Astronomy,1108.0,K3,K3,K3
+Radiation,Physics and Astronomy,1764.0,K3,K3,K3
+Statistical and Nonlinear Physics,Physics and Astronomy,51445.0,K1,K1,K1
+Applied Psychology,Psychology,1850.0,K2,K2,K2
+Clinical Psychology,Psychology,2855.0,K2,K2,K2
+Developmental and Educational Psychology,Psychology,17383.0,K2,K2,K2
+Experimental and Cognitive Psychology,Psychology,65388.0,K1,K1,K3
+General Psychology,Psychology,128.0,K2,K2,K2
+Neuropsychology and Physiological Psychology,Psychology,188.0,K2,K2,K2
+Social Psychology,Psychology,46205.0,K2,K2,K2
+Anthropology,Social Sciences,523.0,K2,K2,K2
+Archeology,Social Sciences,31.0,K3,K3,K2
+Communication,Social Sciences,9397.0,K2,K2,K2
+Cultural Studies,Social Sciences,1817.0,K2,K2,K2
+Demography,Social Sciences,5143.0,K2,K2,K2
+Development,Social Sciences,322.0,K2,K2,K2
+Education,Social Sciences,12072.0,K2,K2,K2
+Gender Studies,Social Sciences,1309.0,K2,K2,K2
+General Social Sciences,Social Sciences,2903.0,K2,K2,K2
+"Geography, Planning and Development",Social Sciences,1393.0,K2,K2,K2
+Health,Social Sciences,1232.0,K2,K2,K2
+Human Factors and Ergonomics,Social Sciences,1280.0,K2,K2,K2
+Law,Social Sciences,4640.0,K2,K2,K2
+Library and Information Sciences,Social Sciences,393.0,K2,K2,K2
+Life-span and Life-course Studies,Social Sciences,161.0,K2,K2,K2
+Linguistics and Language,Social Sciences,1591.0,K2,K2,K2
+Political Science and International Relations,Social Sciences,15294.0,K2,K2,K2
+Public Administration,Social Sciences,497.0,K2,K2,K2
+Safety Research,Social Sciences,32842.0,K2,K2,K2
+Sociology and Political Science,Social Sciences,62514.0,K2,K2,K2
+Transportation,Social Sciences,8621.0,K1,K2,K1
+Urban Studies,Social Sciences,910.0,K2,K2,K2
+Equine,Veterinary,61.0,K3,K1,K3
+Small Animals,Veterinary,406.0,K1,K1,K1

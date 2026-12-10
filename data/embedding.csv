@@ -1,0 +1,2 @@
+metode_embedding,dimensi,k_kmeans,NMI_kmeans_vs_louvain,ARI_kmeans_vs_louvain,silhouette_louvain_di_embedding,silhouette_kmeans
+node2vec (Word2Vec skip-gram),32,3,0.6418337746471685,0.6762236531918624,0.23523912340323444,0.2751774200586333
