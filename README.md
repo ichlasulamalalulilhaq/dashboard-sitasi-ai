@@ -13,9 +13,9 @@ Universitas Sebelas Maret, Surakarta
 ![Data](https://img.shields.io/badge/Data-OpenAlex-1f6feb)
 ![Jurnal](https://img.shields.io/badge/Jurnal-SCImago%202025-f2a600)
 ![Jaringan](https://img.shields.io/badge/Jaringan-Gephi-6a4ce2)
-![Dashboard](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+[![Dashboard](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://dashboard-medsos-paper.streamlit.app/)
 
-[**Baca paper (PDF)**](paper/paper-ai-lintas-bidang.pdf) · [Notebook analisis](notebook/notebook-analisis.ipynb) · [Notebook scraping](notebook/notebook-scrapping.ipynb) · [Dashboard](#dashboard)
+[**Baca paper (PDF)**](paper/paper-ai-lintas-bidang.pdf) · [Notebook analisis](notebook/notebook-analisis.ipynb) · [Notebook scraping](notebook/notebook-scrapping.ipynb) · [**Buka dashboard**](https://dashboard-medsos-paper.streamlit.app/)
 
 <img src="gambar/jaringan-komunitas-subbidang.png" alt="Jaringan 257 subbidang pengutip paper AI, diwarnai menurut kelompok" width="90%">
 
@@ -127,12 +127,16 @@ Membaca enam tabel hasil scraping dan selesai dalam sekitar 10 menit. Semua outp
 
 ### Dashboard
 
+Dashboard bisa langsung dibuka di **[dashboard-medsos-paper.streamlit.app](https://dashboard-medsos-paper.streamlit.app/)**.
+
+Untuk menjalankannya di laptop:
+
 ```
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Dashboard akan terbuka di `http://localhost:8501`. Untuk menayangkannya online, buka share.streamlit.io, pilih repositori ini, lalu isi file utama dengan `app.py`.
+Dashboard akan terbuka di `http://localhost:8501`.
 
 ## Catatan data
 
