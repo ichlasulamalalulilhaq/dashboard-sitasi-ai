@@ -84,13 +84,13 @@ Karena keduanya dikalikan, paper yang sangat populer tetapi hanya dipakai satu b
 
 ## Alur kerja
 
-```mermaid
-flowchart LR
-    A["SCImago 2025<br/>100 jurnal AI"] -->|ISSN| B["OpenAlex<br/>paper & pengutip"]
-    B --> C["notebook-scrapping<br/>6,57 juta relasi"]
-    C --> D["notebook-analisis<br/>5,58 juta relasi bersih"]
-    D --> E["Tabel, grafik,<br/>file Gephi"]
-    D --> F["Dashboard<br/>Streamlit"]
+```
+ SCImago 2025            OpenAlex               notebook-scrapping       notebook-analisis
+ 100 jurnal AI  ──ISSN──► paper & pengutip ────► 6,57 juta relasi ──────► 5,58 juta relasi bersih
+                                                                                 │
+                                                        ┌────────────────────────┴───────────┐
+                                                        ▼                                    ▼
+                                              tabel, grafik, Gephi                 dashboard Streamlit
 ```
 
 1. **Pengumpulan data.** SCImago 2025 menentukan jurnal AI yang terindeks Scopus. OpenAlex menyediakan paper, penulis, dan semua karya yang mengutipnya. Keduanya dihubungkan lewat ISSN.
